@@ -1,0 +1,54 @@
+body{
+	font:arial;
+	background-color: #f4f1ea;
+	color: #333333;
+}
+
+h1 {
+	text-align: center;
+	size: 2.5em;
+	color: green;	
+}
+
+.subtitulo {
+	text-align: center;
+	color: grey;
+}
+
+h2{
+	color: 2e7d32;
+} 
+
+
+ul {
+	color: green;
+	text-align: left;
+}
+
+ul li a {
+	color: green;
+}
+.subtitulo {
+	color: grey;
+
+}
+
+.foto{
+	border: solid 3px green;
+}
+
+.tarjeta {
+	width: 600px;
+	background-color: white;
+	border: solid 2px #2e7d32;
+	margin: 20px;
+	position: center;
+	padding: 20px;
+}
+
+.caja1 {
+	width: 160px;
+	padding: 10px;
+	border: solid 2px;
+	background-color: white;
+}

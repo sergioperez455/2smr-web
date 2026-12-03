@@ -1,0 +1,185 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+header {
+    background-color: #020c1b;
+    border-bottom: 3px solid #64ffda;
+    display: flex;
+    justify-content: space-between; /* Menú a la izquierda y título a la derecha */
+    align-items: center; /* Centrado vertical */
+    padding: 20px 50px;
+}
+
+/* Lista del menú */
+header nav ul {
+    list-style: none; /* Sin viñetas */
+    display: flex; /* Elementos en fila */
+    gap: 20px; /* Separación entre enlaces */
+}
+
+/* Enlaces del menú */
+header nav a {
+    text-decoration: none; /* Elimina el subrayado por defecto de los enlaces */
+    color: White; /* Pone el color de la letra en blanco */
+    font-weight: bold; /* Pone el texto en negrita */
+    transition: color 0.4; /* Hace que el cambio de color sea suave (dura 0.4 segundos) */
+}
+
+header nav a:hover {
+    color: #64ffda; /* Color turquesa al pasar el ratón */
+}
+
+/* Título CINEFLEX */
+header .logo h1 {
+    color: #64ffda; /* Pone el texto CINEFLEX en color verde turquesa */
+}
+body {
+    background-color: #0a192f; /* Elimina la franja blanca */
+    color: #e6f1ff; /* Hace visible el texto del copyright */
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.main1 {
+    background-color: #112240; /* Fondo azul oscuro intermedio */
+    padding: 60px 10%; /* Relleno interior: 60px arriba/abajo y 10% a los lados */
+    display: grid; /* Coloca el formulario y el texto en fila (horizontal) */
+    grid-template-columns: 1fr 2fr;
+    align-items: center; /* Centra verticalmente ambos contenedores */
+    gap: 60px; /* Separación horizontal entre el formulario y el texto */
+}
+.formulario {
+    background-color: #ffffff; /* Color de fondo blanco */
+    color: #0a192f; /* Texto oscuro para que se lea sobre el blanco */
+    width: 350px; /* Ancho fijo de 350px */
+    padding: 30px; /* Relleno interior de 30px */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3); /* Sombra exterior */
+    border-radius: 10px; /* Bordes redondeados */
+}
+.formulario h3 {
+    text-align: center; /* Centra el texto "Crea tu cuenta" */
+    margin-bottom: 20px; /* Margen inferior de 20 píxeles */
+    font-size: 1.4rem; /* Tamaño de letra del título */
+}
+.formulario label {
+    display: block; /* Hace que la etiqueta ocupe toda la línea encima de la caja */
+    margin-bottom: 5px; /* Pequeña separación con su caja de texto */
+    font-weight: bold; /* Texto en negrita */
+    font-size: 0.9rem; /* Tamaño de letra ligeramente más pequeño */
+}
+.checkbox-grupo {
+    display: flex; /* Coloca la casilla y el texto en la misma línea */
+    align-items: center; /* Alinea verticalmente la casilla con el texto */
+    gap: 8px; /* Separación de 8px entre la casilla y el texto */
+    margin-bottom: 15px; /* Margen inferior antes del botón */
+}
+.formulario input[type="email"],
+.formulario input[type="password"] {
+    width: 100%; /* Ocupan todo el ancho disponible del formulario */
+    padding: 10px; /* Relleno interior para que el texto no toque el borde */
+    margin-bottom: 15px; /* Margen inferior de 15px para que no se peguen */
+    border: 1px solid #cccccc; /* Borde gris fino */
+    border-radius: 4px; /* Bordes ligeramente redondeados */
+}
+.checkbox-grupo label {
+    margin-bottom: 0; /* Quita el margen inferior para que quede bien alineada */
+    font-weight: normal; /* Quita la negrita para este texto */
+}
+.formulario button {
+    background-color: #d63384; /* Color de fondo rosa/magenta */
+    width: 100%; /* Ocupa el 100% del ancho del formulario */
+    padding: 12px; /* Relleno interior de 12 píxeles */
+    color: #ffffff; /* Color de letra blanco */
+    border: none; /* Quita el borde gris por defecto de los botones */
+    border-radius: 5px; /* Bordes redondeados de 5 píxeles */
+    font-weight: bold; /* Texto en negrita */
+    transition: background-color 0.3s ease; /* Suaviza el cambio de color */
+}
+.formulario button:hover {
+    background-color: #a82063; /* Oscurece el color de fondo del botón */
+}
+.texto h2 {
+    font-size: 2.5rem; /* Tamaño de letra grande (3rem) */
+    color: #ccd6f6; /* Color gris azulado muy claro */
+    margin-bottom: 20px; /* Separación inferior de 20 píxeles respecto al párrafo */
+}
+.texto p {
+    color: #8892b0; /* Color gris azulado apagado */
+    line-height: 1.5; /* Espaciado entre líneas para facilitar la lectura */
+}
+.grid-tarjeta{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap: 25px; /* Separación de 25px entre tarjetas */   
+}
+.Peliculas {
+    padding: 50px 5%; /* Espaciado interior de la sección */
+    background-color: #0a192f;
+}
+.Peliculas h2 {
+    margin-bottom: 40px; /* Margen inferior de 40px */
+    border-left: 5px solid #64ffda; /* Borde izquierdo sólido de 5px turquesa */
+    padding-bottom: 15px; /* Padding inferior de 15px */
+    padding-left: 15px; /* Separación entre el borde izquierdo y el texto */
+    color: #e6f1ff; /* Color de texto principal */
+}
+.tarjeta {
+    border: 1px solid #233554; /* Borde sólido de 1px */
+    border-radius: 8px; /* Radio del borde de 8px */
+    background-color: #112240; /* Fondo de la tarjeta */
+    text-align: center; /* Alinea todo el texto al centro */
+    padding-bottom: 20px; /* Espacio debajo del botón */
+    transition: transform 0.3s ease, border-color 0.3s ease; /* Suaviza el efecto hover */
+}
+/* Efecto al pasar el ratón por encima de la tarjeta */
+.tarjeta:hover { 
+    transform: scale(1.03); /* Aumenta ligeramente el tamaño */
+    border-color: #64ffda; /* Cambia el color del borde a turquesa */
+}
+.tarjeta img {
+    width: 100%; /* Ocupa el 100% del ancho de la tarjeta */
+    height: 250px; /* Altura exacta de 250px */
+    object-fit: cover; /* Evita que la imagen se deforme */
+    display: block; /* Elimina espacios residuales inferiores */
+    margin-bottom: 15px; /* Separación con el título h3 */
+}
+.tarjeta h3 {
+    margin-bottom: 5px; /* Margen inferior de 5px */
+    color: #e6f1ff; /* Color blanco azulado */
+}
+.tarjeta p {
+    color: #8892b0; /* Color gris azulado */
+    font-style: italic; /* Texto en cursiva */
+    margin-bottom: 15px; /* Margen inferior de 15px */
+}
+.tarjeta a {
+    text-decoration: none; /* Sin subrayado */
+    color: #64ffda; /* Texto turquesa */
+    border: 1px solid #64ffda; /* Borde turquesa */
+    padding: 8px 18px; /* Relleno interior */
+    border-radius: 4px; /* Bordes redondeados */
+    font-size: 0.9rem; /* Tamaño de letra */
+    transition: background-color 0.3s ease; /* Transición suave */
+}
+/* Efecto al pasar el ratón por el botón Ver Trailer */
+.tarjeta a:hover {
+    background-color: rgba(100, 255, 218, 0.1); /* Fondo turquesa semitransparente */
+}
+footer {
+    display: flex; /* Activa Flexbox para centrar */
+    flex-direction: column; /* Apila el texto y el enlace uno debajo del otro */
+    justify-content: center; /* Centra verticalmente */
+    align-items: center; /* Centra horizontalmente */
+    gap: 8px; /* Pequeña separación entre líneas */
+    padding: 20px; /* Padding de 20px */
+    height: 80px; /* Altura de 80px */
+    background-color: #020c1b; /* Fondo azul muy oscuro */
+    margin-top: 50px; /* Margen superior de 50px */
+    font-size: 0.9rem; /* Tamaño de letra 0.9rem */
+}
+
+footer a {
+    color: #64ffda; /* Color turquesa para el enlace "Volver inicio" */
+}

@@ -1,86 +1,44 @@
+/* ==========================================================================
+   1. ESTILOS GENERALES Y SELECTORES BÁSICOS (Etiqueta, Clase e ID)
+   ========================================================================== */
 body{
-    background-color:khaki;
-    margin: 0 auto;
+  background-color: khaki; /* Fondo color caqui para toda la página */
+  margin: 0 auto;          /* 0 arriba/abajo | 'auto' centra el bloque horizontalmente (si tiene width) */
 }
 
+/* SELECTOR DE CLASE (.) -> Se puede usar en muchas etiquetas distintas */
 .texto-destacado{
-    color: blue;
+  color: blue;             /* Color del texto azul */
 }
 
- ul {
-  list-style-type: none;
+/* ==========================================================================
+   2. MENÚ DE NAVEGACIÓN HORIZONTAL (Lista <ul> convertida en barra)
+   ========================================================================== */
+ul {
+  list-style-type: none;         /* Quita los puntitos (viñetas) de la lista */
   margin: 0;
   padding: 0;
-  overflow: hidden;
-  background-color: lightpink;
+  overflow: hidden;              /* TRUCO CLAVE: Hace que la barra recupere su altura aunque los <li> tengan float */
+  background-color: lightpink;   /* Color de fondo de toda la barra del menú */
 }
 
 ul li {
-  float: left;
+  float: left;                   /* Pone los elementos de la lista uno al lado del otro (en horizontal) */
 }
 
+/* SELECTOR DESCENDENTE: Enlaces (<a>) que están dentro de <li>, dentro de <ul> */
 ul li a {
-  display: block;
-  color: blue;
-  text-align: center;
-  padding: 14px 16px;
-  text-decoration: none;
+  display: block;                /* Convierte el enlace en bloque para que acepte bien el padding y sea clickable toda la caja */
+  color: blue;                   /* Color del texto del enlace */
+  text-align: center;            /* Centra el texto dentro de su botón */
+  padding: 14px 16px;            /* Tamaño del botón: 14px arriba/abajo | 16px izquierda/derecha */
+  text-decoration: none;         /* Quita el subrayado típico de los enlaces */
 }
 
+/* PSEUDOCLASE :hover -> Cambia el estilo cuando pasas el ratón por encima */
 ul li a:hover {
-  background-color: white;
-  color: red;
+  background-color: white;       /* Fondo blanco al pasar el ratón */
+  color: red;                    /* Letra roja al pasar el ratón */
 }
 
-#destacado{
-border-style: dashed;
-border-color: yellow;
-background-color: lightyellow;
-padding: 1%;
-}
-
-.caja{
-    border-style: solid;
-    border-color: blue;
-    box-sizing:border-box;
-    width:30%;
-    float:left;
-    position:relative;
-    margin-left:3%;
-    margin-right:3%;
-}
-.caja p{
-    color:green;
-}
-
-.caja p:first-child {
-font-weight: bold;
-text-decoration: underline;
-}
-/* Segundo párrafo dentro de la caja */
-.caja p:nth-of-type(2) {
-clear: both; /* fuerza a empezar debajo del flotado anterior */
-padding: 5px;
-}
-
-.izquierda{
-    float:left;
-}
-
-.derecha{
-    float:right;
-}
-
-footer{
-    position: absolute;
-    bottom: 0;
-}
-
-footer p:first-child{
-    color:dimgrey;
-}
-
-footer p{
-    font-weight:bold;
-    color:darkgrey;
-}
+/* =================================================================

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="css/estilos.css">
+<title>Cineflex</title>
+</head>
+<body>
+	<header class="cabecera" id="inicio">
+	    <!-- Menú de navegación a la izquierda -->
+	    <nav class="menu">
+	      <ul>
+	        <li><a href="#">Estrenos</a></li>
+	        <li><a href="#">Series</a></li>
+	        <li><a href="#">Películas</a></li>
+	        <li><a href="https://www.iesmedinaazahara.es/" target="_blank">Mi Lista</a></li>
+	      </ul>
+	    </nav>
+
+	    <!-- Logo a la derecha -->
+	    <div class="logo">
+            <h1>CINEFLEX</h1>
+        </div>
+	  </header>
+	<main>
+        <section class="main1">
+            <div class="formulario">
+                    <h3>Crea tu cuenta</h3>
+                    <label for="correo">Correo Electrónico</label>
+                    <input type="email" id="correo" name="correo" placeholder="ejemplo@mail.com" required>
+                    <label for="password">Contraseña</label>
+                    <input type="password" id="password" name="password" placeholder="xxx" required>
+                    <div class="checkbox-grupo">
+                        <input type="checkbox" id="condiciones" name="condiciones">
+                        <label for="condiciones">Acepto condiciones</label>
+                    </div>
+                    
+                    <!-- Botón de envío del formulario -->
+                    <button type="submit">Registrarse</button>
+                </form>
+            </div>
+            <div class="texto">
+                <h2>Cine sin límites.</h2>
+                <p>Disfruta donde quieras. Cancela cuando quieras. Las mejores series y películas exclusivas te esperan aquí.</p>
+            </div>
+
+        </section>
+        <section class="Peliculas">
+                <h2>Nuevos Lanzamientos</h2>
+            <div class="grid-tarjeta">
+                <div class="tarjeta">
+                    <img src="img/peli1.jpg" alt="Película 1">
+                    <h3>Interstelar</h3>
+                    <p>Ciencia Ficción</p>
+                    <a href="#">Ver Trailer</a>
+                </div>
+                <div class="tarjeta">
+                    <img src="img/peli2.jpg" alt="Película 2">
+                    <h3>Joker</h3>
+                    <p>Drama / Thriller</p>
+                    <a href="#">Ver Trailer</a>
+                </div>
+                <div class="tarjeta">
+                    <img src="img/peli3.jpg" alt="Película 3">
+                    <h3>Dune</h3>
+                    <p>Aventura</p>
+                    <a href="#">Ver Trailer</a>
+                </div>
+                <div class="tarjeta">
+                    <img src="img/peli4.jpg" alt="Película 4">
+                    <h3>Avatar</h3>
+                    <p>Fantasía</p>
+                    <a href="#">Ver Trailer</a>
+                </div>
+            </div> 
+
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 CineFlex SMR - Todos los derechos reservados.</p>
+        <a href="#inicio">Volver inicio</a>
+    </footer>	  	
+</body>
+</html>

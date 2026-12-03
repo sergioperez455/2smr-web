@@ -1,0 +1,34 @@
+*{
+	box-sizing: border-box;
+}
+body{
+	width: 80%;
+	margin: 0 auto;
+	background-color: lightblue;
+}
+.contenedor{
+	display: flex;
+	flex-direction: row;  /* Esto hace que los elementos se pongan en fila uno al lado del otro */
+	justify-content: left;
+	align-items: center;
+	height: 50vh;
+	width: 100%;
+}
+
+.item{
+	border: 2px solid red;
+	background-color: cyan;
+	margin: 10px;
+	padding: 10px;
+	text-align: center;
+
+}
+
+.izq{
+	display: flex;
+	flex-direction: row;
+}
+
+.item3{
+	align-self: flex-end;
+}

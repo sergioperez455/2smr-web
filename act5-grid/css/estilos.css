@@ -1,0 +1,254 @@
+/* =========================================
+   1. CONFIGURACIÓN GLOBAL (RESET Y FUENTES)
+   ========================================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+/* =========================================
+   2. ESTRUCTURA PRINCIPAL CON GRID AREAS
+   ========================================= */
+.grid-container {
+    display: grid;
+    grid-template-areas:
+        "principio principio principio"
+        "main      main      main"
+        "footer    footer    footer";
+    grid-template-rows: auto 1fr auto; /* Cabecera y pie ajustados, main ocupa el resto */
+    min-height: 100vh; /* Altura mínima de toda la pantalla */
+    background-color: #0a192f; /* Fondo azul muy oscuro */
+    color: #e6f1ff; /* Color de texto principal blanco azulado */
+}
+
+/* =========================================
+   3. CABECERA Y MENÚ DE NAVEGACIÓN
+   ========================================= */
+.cabecera {
+    grid-area: principio;
+    background-color: #020c1b;
+    border-bottom: 3px solid #64ffda;
+    display: grid;
+    grid-template-columns: auto auto;
+    justify-content: space-between; /* Menú a la izquierda y título a la derecha */
+    align-items: center; /* Centrado vertical */
+    padding: 20px 50px;
+}
+
+/* Lista del menú */
+header nav ul {
+    list-style: none; /* Sin viñetas */
+    display: grid;
+    grid-auto-flow: column; /* Elementos en fila (horizontal) */
+    gap: 20px; /* Separación entre enlaces */
+}
+
+/* Enlaces del menú */
+header nav a {
+    text-decoration: none; /* Quita el subrayado */
+    color: #ffffff; /* Texto en blanco */
+    font-weight: bold; /* Negrita */
+    transition: color 0.4s ease; /* Cambio de color suave */
+}
+
+header nav a:hover {
+    color: #64ffda; /* Color turquesa al pasar el ratón */
+}
+
+/* Título CINEFLEX */
+header .logo h1 {
+    color: #64ffda; /* Verde turquesa */
+}
+body {
+    background-color: #0a192f; /* Elimina la franja blanca */
+    color: #e6f1ff; /* Hace visible el texto del copyright */
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+/* =========================================
+   4. CONTENIDO PRINCIPAL (MAIN)
+   ========================================= */
+.main {
+    grid-area: main;
+}
+
+/* --- SECCIÓN 1: FORMULARIO Y TEXTO --- */
+.main1 {
+    background-color: #112240; /* Fondo azul oscuro intermedio */
+    padding: 60px 10%;
+    display: grid;
+    grid-template-columns: 1fr 2fr; /* Formulario a la izquierda, texto a la derecha */
+    align-items: center;
+    gap: 60px;
+}
+
+/* Contenedor del formulario */
+.formulario {
+    background-color: #ffffff; /* Fondo blanco */
+    color: #0a192f; /* Texto oscuro */
+    width: 350px;
+    padding: 30px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+}
+
+.formulario h3 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 1.4rem;
+}
+
+.formulario label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+.formulario input[type="email"],
+.formulario input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+}
+
+/* Casilla de aceptar condiciones */
+.checkbox-grupo {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 15px;
+}
+
+.checkbox-grupo label {
+    margin-bottom: 0;
+    font-weight: normal;
+}
+
+/* Botón Registrarse */
+.formulario button {
+    background-color: #d63384;
+    width: 100%;
+    padding: 12px;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.formulario button:hover {
+    background-color: #a82063;
+}
+
+/* Texto descriptivo de la derecha */
+.texto h2 {
+    font-size: 3rem;
+    color: #ccd6f6;
+    margin-bottom: 20px;
+}
+
+.texto p {
+    font-size: 1.2rem;
+    color: #8892b0;
+    line-height: 1.5;
+}
+
+/* --- SECCIÓN 2: GALERÍA DE PELÍCULAS --- */
+.Peliculas {
+    padding: 50px 5%;
+}
+
+.Peliculas h2 {
+    text-align: center;
+    margin-bottom: 40px;
+    border-left: 5px solid #64ffda;
+    padding-bottom: 15px;
+    padding-left: 15px;
+    color: #e6f1ff;
+}
+
+/* Cuadrícula 2x2 de tarjetas */
+.grid-tarjeta {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+/* Tarjeta individual */
+.tarjeta {
+    border: 1px solid #233554;
+    border-radius: 8px;
+    overflow: hidden;
+    background-color: #112240;
+    text-align: center;
+    padding-bottom: 20px;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.tarjeta:hover {
+    transform: scale(1.03);
+    border-color: #64ffda;
+}
+
+.tarjeta img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.tarjeta h3 {
+    margin-bottom: 5px;
+    color: #e6f1ff;
+}
+
+.tarjeta p {
+    font-size: 0.9rem;
+    color: #8892b0;
+    font-style: italic;
+    margin-bottom: 15px;
+}
+
+/* Botón Ver Trailer */
+.tarjeta a {
+    display: inline-block;
+    text-decoration: none;
+    color: #64ffda;
+    border: 1px solid #64ffda;
+    padding: 8px 18px;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    transition: background-color 0.3s ease;
+}
+
+.tarjeta a:hover {
+    background-color: rgba(100, 255, 218, 0.1);
+}
+
+/* =========================================
+   5. PIE DE PÁGINA (FOOTER)
+   ========================================= */
+footer {
+    grid-area: footer;
+    display: grid;
+    justify-items: center;
+    align-content: center;
+    gap: 8px;
+    padding: 20px;
+    height: 80px;
+    background-color: #020c1b;
+    margin-top: 50px;
+    font-size: 0.9rem;
+}
+
+footer a {
+    color: #64ffda;
+}

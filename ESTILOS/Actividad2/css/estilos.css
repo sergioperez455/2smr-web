@@ -1,49 +1,108 @@
+/* ==========================================================================
+   1. RESET UNIVERSAL (*)
+   Aplica estas reglas a TODOS los elementos de la página desde cero.
+   ========================================================================== */
 *{
-	box-sizing: border-box;
-	padding: 0;
-	margin: 0;
+  box-sizing: border-box; /* CLAVE: El padding y el borde NO suman tamaño extra al width */
+  padding: 0;             /* Quita rellenos internos por defecto del navegador */
+  margin: 0;              /* Quita márgenes externos por defecto del navegador */
 }
+
+/* ==========================================================================
+   2. MODELO DE CAJA BÁSICO (Box Model)
+   ========================================================================== */
 .caja1{
-	margin:2%;
-	padding: 20px;
-	width: 40%;
-	text-align: justify;
-	background-color: yellowgreen;
-	border: 10px solid #e7a219;
+  margin: 2%;                  /* Espacio EXTERIOR (separa esta caja de otras) */
+  padding: 30px;               /* Espacio INTERIOR (separa el texto del borde) */
+  width: 40%;                  /* Ancho de la caja respecto a su contenedor padre */
+  text-align: justify;         /* Alinea el texto a izquierda y derecha (tipo periódico) */
+  background-color: #ffff61;   /* Color de fondo amarillo claro (en hexadecimal) */
+  border: 10px solid orange;   /* Borde: grosor (10px) + estilo (sólido) + color */
 }
+
+.caja12{
+  margin: 2%;
+  padding: 2px;
+  width: 100%;                 /* Ocupa todo el ancho disponible de la caja donde esté metida */
+  text-align: justify;
+  background-color: white;
+  border: 2px solid blue;
+}
+
+/* ==========================================================================
+   3. BORDES ESPECIALES, ESQUINAS Y SOMBRAS
+   ========================================================================== */
 .caja2{
-	margin: 2%;
-	padding: 20px 20px 20px 20px;
-	width: 40%;
-	text-align: justify;
-	float: left;
-	background-color: yellow;
-	border: 3px dotted;
-	border-radius: 10px;
-	box-shadow: 5px 9px 3px gray;
-	float: left;
+  margin: 2%;
+  padding: 30px;
+  width: 40%;
+  text-align: justify;
+  background-color: #ffff61;
+  border: 4px dashed black;         /* Borde discontinuo (rayitas) */
+  
+  /* ¡OJO EN EL EXAMEN! 'shadow' NO existe en CSS, lo correcto es: box-shadow */
+  shadow: 5px 9px 3px gray;         /* Sombra: eje X (5px) | eje Y (9px) | difuminado (3px) | color */
+  
+  border-bottom-left-radius: 50px;  /* Redondea SOLO la esquina inferior izquierda */
+  border-top-right-radius: 50px;    /* Redondea SOLO la esquina superior derecha */
 }
-pre{
-	margin: 2px;
-	border:2px solid blue;
-	background-color:white;
+
+/* Clase suelta para cambiar colores rápidos de texto y fondo */
+.blanco{
+  color: blue;             /* Color de la LETRA */
+  background-color: white; /* Color del FONDO */
 }
+
+/* ==========================================================================
+   4. POSICIONAMIENTO (Position y Float)
+   ========================================================================== */
 .caja3{
-	widht: 40%;
-	margin:2%;
-	float: right;
-	position: absolute;
-	top:0;
-	right:0;
+  margin: 2%;
+  padding: 30px;
+  width: 40%;
+  float: right;            /* Flota a la derecha (OJO: al usar position:absolute, esto se ignora) */
+  position: absolute;      /* Saca la caja del flujo normal y la coloca respecto a la pantalla (o padre relative) */
+  top: 0;                  /* Pegada arriba del todo (0px desde el borde superior) */
+  right: 0;                /* Pegada a la derecha del todo (0px desde el borde derecho) */
+  text-align: justify      /* (Falta punto y coma ';', pero funciona por ser la última línea) */
 }
 
-p.bola{
-	margin:2%;
-	border: 10px solid black;
-	border-image-source: url("../img/bola-100.png");
-	text-align: justify;
+/* ==========================================================================
+   5. BORDES CON IMÁGENES (Border-Image)
+   Para que funcione border-image, SIEMPRE hace falta declarar un 'border' antes.
+   ========================================================================== */
+.caja31{
+  margin: 2%;
+  padding: 5px;
+  width: 100%;
+  border: 10px solid transparent;                /* Paso 1: Reservar el hueco del borde (10px) */
+  border-image-source: url("../img/bola-100.png"); /* Paso 2: Ruta de la imagen (sale una carpeta atrás y entra en img) */
+  text-align: justify;
 }
-p.pastilla{
-	border: silver 25px solid;
 
+.caja32{
+  margin: 2%;
+  padding: 5px;
+  width: 100%;
+  border: 10px solid transparent;
+  border-image-source: url("../img/pastilla.png");
+  border-image-slice: 25;  /* Corta la imagen en 9 zonas dejando 25px en esquinas/bordes sin deformar */
+  text-align: justify;
+}
+
+.caja33{
+  border: silver 20px solid;                       /* Color de respaldo si no carga la imagen */
+  border-width: 50px 80px 20px 80px;               /* Grosores distintos: Arriba | Derecha | Abajo | Izquierda (sentido reloj) */
+  border-image-source: url("../img/ventana.png");
+  border-image-slice: 50 80 20 80;                 /* Cortes exactos coincidiendo con el ancho de cada lado */
+  text-align: justify
+}
+
+.caja34{
+  border: silver 40px solid;
+  border-image-source: url("../img/hormigas.png");
+  border-image-slice: 70;
+  border-image-repeat: stretch; /* Estira la imagen para cubrir el borde (otras opciones: repeat, round) */
+  padding: 5px;
+  text-align: justify;
 }
